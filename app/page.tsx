@@ -8,12 +8,12 @@ type Doc = (typeof documents)[number];
 const synonymGroups = [
   ["absenz", "abwesen", "fehlen", "fehlzeit", "krank", "krankheit", "arzt", "dispens", "urlaub", "freistell", "beurlaub", "ferien", "ferienverlängerung", "ferienverlaengerung", "weihnachtsferien", "familienurlaub", "schulfrei"],
   ["note", "noten", "bewertung", "leistung", "zeugnis", "promotion", "durchschnitt", "prüfung", "examen", "matura", "abschluss"],
-  ["übertritt", "eintritt", "aufnahme", "wechsel", "austritt", "wiedereintritt", "schulwechsel"],
+  ["übertritt", "eintritt", "aufnahme", "austritt", "wiedereintritt", "schulwechsel", "schule wechseln"],
   ["ausland", "auslandsjahr", "sprachaufenthalt", "fremdsprache", "austausch"],
   ["profil", "schwerpunktfach", "spf", "ergänzungsfach", "ef", "bilingual", "zweisprachig"],
   ["maturaarbeit", "matura-arbeit", "ma", "facharbeit", "fa", "fachmaturaarbeit", "fma", "abschlussarbeit", "plagiat", "ki", "künstliche intelligenz", "chatgpt"],
   ["reise", "bildungsreise", "klassenreise", "exkursion", "lager", "ausflug"],
-  ["informatik", "it", "ict", "computer", "laptop", "byod", "passwort", "cyber", "datenschutz", "software"],
+  ["informatik", "it", "ict", "it-sicherheit", "sicherheit", "computer", "laptop", "byod", "passwort", "cyber", "datenschutz", "software"],
   ["raum", "zimmer", "gebäude", "hausordnung", "schulordnung", "rauch", "zigarette", "sportanlage", "turnhalle"],
   ["lehrperson", "lehrer", "lehrerin", "klassenlehrperson", "klassenlehrer", "mentor", "fachvorstand", "rektor", "prorektor", "schulleitung"],
   ["gebühr", "kosten", "bezahlen", "spesen", "entschädigung", "vergünstigung", "rabatt"],
@@ -23,7 +23,7 @@ const synonymGroups = [
   ["praktikum", "orientierungspraktikum", "berufspraxis"],
 ];
 
-const stopWords = new Set(["ich", "die", "der", "das", "ein", "eine", "einen", "ist", "sind", "und", "oder", "zu", "zur", "zum", "von", "für", "mit", "wie", "was", "wenn", "darf", "muss", "kann", "wir", "man", "meine", "mein", "bei", "an", "auf", "über", "im", "in"]);
+const stopWords = new Set(["ich", "die", "der", "das", "ein", "eine", "einen", "ist", "sind", "und", "oder", "zu", "zur", "zum", "von", "für", "mit", "wie", "was", "wenn", "darf", "muss", "kann", "wir", "man", "meine", "mein", "bei", "an", "auf", "über", "im", "in", "ksa", "schule", "schulisch", "frage", "beachten", "regel", "regeln", "reglement"]);
 
 function normalize(text: string) {
   return text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9äöüß]+/g, " ").trim();
@@ -37,24 +37,57 @@ function termsFor(question: string) {
   synonymGroups.forEach((group) => {
     const matches = group.some((word) => {
       const candidate = normalize(word);
-      return candidate.length <= 3 ? tokens.has(candidate) : normalized.includes(candidate);
+      if (candidate.includes(" ")) return normalized.includes(candidate);
+      if (candidate.length <= 3) return tokens.has(candidate);
+      return [...tokens].some((token) => {
+        if (token === candidate) return true;
+        if (candidate.length < 5 || !token.startsWith(candidate)) return false;
+        return /^(e|en|er|ern|es|s|ung|ungen)$/.test(token.slice(candidate.length));
+      });
     });
-    if (matches) group.forEach((word) => expanded.add(normalize(word)));
+    if (matches) group.forEach((word) => {
+      const candidate = normalize(word);
+      // Kurze Kürzel dürfen nur gewichten, wenn sie tatsächlich eingegeben wurden.
+      if (candidate.length > 3 || tokens.has(candidate)) expanded.add(candidate);
+    });
   });
   return [...expanded];
 }
 
-function scoreDoc(doc: Doc, terms: string[]) {
+function scoreDoc(doc: Doc, terms: string[], question: string) {
   const title = normalize(doc.name);
   const context = normalize(`${doc.category} ${doc.subCategory}`);
   let score = 0;
   terms.forEach((term) => {
+    if (term.length <= 3) {
+      const exactShort = new RegExp(`(^|\\s)${term}(\\s|$)`).test(title);
+      if (exactShort) score += 8;
+      return;
+    }
     if (title.includes(term)) score += term.length > 5 ? 8 : 5;
     if (context.includes(term)) score += 3;
     const stem = term.slice(0, Math.max(4, term.length - 2));
     if (stem.length >= 4 && title.includes(stem)) score += 3;
   });
   if (/\.pdf$/i.test(doc.name)) score += 0.25;
+  const code = doc.name.match(/^\d+(?:\.\d+[a-z]?|\.\d+)/)?.[0];
+  const normalizedQuestion = normalize(question);
+  const queryTokens = new Set(normalizedQuestion.split(/\s+/));
+  const hasSignal = (signal: string) => signal.includes(" ") ? normalizedQuestion.includes(signal) : signal.length <= 3 ? queryTokens.has(signal) : queryTokens.has(signal) || [...queryTokens].some((token) => token.startsWith(signal));
+  const preferredCodes: Array<[string[], string, number]> = [
+    [["schwerpunktfach", "spf"], "210.10", 100],
+    [["erganzungsfach", "ef"], "210.15", 100],
+    [["bilingual", "zweisprachig"], "210.12", 110],
+    [["ma"], "210.40", 100],
+    [["facharbeit", "fa"], "220.40", 100],
+    [["fachmaturaarbeit", "fma"], "220.45", 120],
+    [["ki", "plagiat", "chatgpt", "kunstliche intelligenz"], "300.60", 160],
+    [["it sicherheit", "ict sicherheit", "cyber", "passwort"], "600.10", 120],
+    [["rauch", "zigarette"], "700.30", 100],
+  ];
+  preferredCodes.forEach(([signals, preferred, boost]) => {
+    if (preferred === code && signals.some(hasSignal)) score += boost;
+  });
   return score;
 }
 
@@ -87,7 +120,7 @@ export default function Home() {
   const hits = useMemo(() => {
     if (!submitted) return [];
     const terms = termsFor(submitted);
-    return documents.map((doc) => ({ ...doc, score: scoreDoc(doc, terms) })).filter((d) => d.score >= 3).sort((a, b) => b.score - a.score || a.name.localeCompare(b.name)).slice(0, 8);
+    return documents.map((doc) => ({ ...doc, score: scoreDoc(doc, terms, submitted) })).filter((d) => d.score >= 3).sort((a, b) => b.score - a.score || a.name.localeCompare(b.name)).slice(0, 8);
   }, [submitted]);
   const catalog = activeCategory === "Alle" ? documents : documents.filter((d) => d.category === activeCategory);
 
