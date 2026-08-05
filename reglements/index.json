@@ -1,0 +1,536 @@
+[
+  {
+    "name": "100.10 Weisungen über den Eintritt in die KSA.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/1._Aufnahme_und_Uebertritt/1._Allgemein/100.10%20Weisungen%20%C3%BCber%20den%20Eintritt%20in%20die%20KSA.pdf?forcedownload=1",
+    "category": "Aufnahme und Uebertritt",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "110.10 Weisungen über den Übertritt Wiedereintritt Austritt.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/1._Aufnahme_und_Uebertritt/2._Gymnasium/110.10%20Weisungen%20%C3%BCber%20den%20%C3%9Cbertritt%20Wiedereintritt%20Austritt.pdf?forcedownload=1",
+    "category": "Aufnahme und Uebertritt",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "110.20 Weisungen über das Auslandsjahr_ab SJ 2023_24.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/1._Aufnahme_und_Uebertritt/2._Gymnasium/110.20%20Weisungen%20%C3%BCber%20das%20Auslandsjahr_ab%20SJ%202023_24.pdf?forcedownload=1",
+    "category": "Aufnahme und Uebertritt",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "110.20 Weisungen über das Auslandsjahr.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/1._Aufnahme_und_Uebertritt/2._Gymnasium/110.20%20Weisungen%20%C3%BCber%20das%20Auslandsjahr.pdf?forcedownload=1",
+    "category": "Aufnahme und Uebertritt",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "120.10 Weisungen über den Übertritt bzw. Wiedereintritt FMS.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/1._Aufnahme_und_Uebertritt/3._Fachmittelschule/120.10%20Weisungen%20%C3%BCber%20den%20%C3%9Cbertritt%20bzw.%20Wiedereintritt%20FMS.pdf?forcedownload=1",
+    "category": "Aufnahme und Uebertritt",
+    "subCategory": "Fachmittelschule"
+  },
+  {
+    "name": "200.30 Weisungen über den Fremdsprachenaufenthalt.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/1._Allgemein/200.30%20Weisungen%20%C3%BCber%20den%20Fremdsprachenaufenthalt.pdf?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "200.50 Reglement über die Bildungsreise.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/1._Allgemein/200.50%20Reglement%20%C3%BCber%20die%20Bildungsreise.pdf?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "200.51 Verhaltenskodex für die Bildungsreise.docx",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/1._Allgemein/200.51%20Verhaltenskodex%20f%C3%BCr%20die%20Bildungsreise.docx?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "200.52 Bestätigung für Klassenexkursionen.docx",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/1._Allgemein/200.52%20Best%C3%A4tigung%20f%C3%BCr%20Klassenexkursionen.docx?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "210.00 Ausbildung und Lehrpläne der KSA.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/2._Gymnasium/210.00%20Ausbildung%20und%20Lehrpl%C3%A4ne%20der%20KSA.pdf?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "210.05 Weisungen über die Wahl und den Wechsel des Profils.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/2._Gymnasium/210.05%20Weisungen%20%C3%BCber%20die%20Wahl%20und%20den%20Wechsel%20des%20Profils.pdf?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "210.10 Weisungen über die Wahl und den Wechsel des Schwerpunktfaches.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/2._Gymnasium/210.10%20Weisungen%20%C3%BCber%20die%20Wahl%20und%20den%20Wechsel%20des%20Schwerpunktfaches.pdf?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "210.11 Weisungen über den interdisziplinären SPF-Unterricht während den Maturaprüfungen.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/2._Gymnasium/210.11%20Weisungen%20%C3%BCber%20den%20interdisziplin%C3%A4ren%20SPF-Unterricht%20w%C3%A4hrend%20den%20Maturapr%C3%BCfungen.pdf?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "210.12 Weisungen über die Wahl und den Wechsel der bilingualen Maturität.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/2._Gymnasium/210.12%20Weisungen%20%C3%BCber%20die%20Wahl%20und%20den%20Wechsel%20der%20bilingualen%20Maturit%C3%A4t.pdf?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "210.15 Weisungen über die Wahl des Ergänzungsfaches.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/2._Gymnasium/210.15%20Weisungen%20%C3%BCber%20die%20Wahl%20des%20Erg%C3%A4nzungsfaches.pdf?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "210.40 Reglement über die Maturaarbeit.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/2._Gymnasium/210.40%20Reglement%20%C3%BCber%20die%20Maturaarbeit.pdf?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "210.60 Weisungen über den Instrumental- und Sologesangsunterricht Gymi.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/2._Gymnasium/210.60%20Weisungen%20%C3%BCber%20den%20Instrumental-%20und%20Sologesangsunterricht%20Gymi.pdf?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "220.00 Ausbildung an der Fachmittelschule und Lehrpläne_ab SJ 21-22.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/3._Fachmittelschule/220.00%20Ausbildung%20an%20der%20Fachmittelschule%20und%20Lehrpl%C3%A4ne_ab%20SJ%2021-22.pdf?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Fachmittelschule"
+  },
+  {
+    "name": "220.00 Ausbildung an der Fachmittelschule und Lehrpläne.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/3._Fachmittelschule/220.00%20Ausbildung%20an%20der%20Fachmittelschule%20und%20Lehrpl%C3%A4ne.pdf?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Fachmittelschule"
+  },
+  {
+    "name": "220.20 Weisungen über das Orientierungspraktikum.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/3._Fachmittelschule/220.20%20Weisungen%20%C3%BCber%20das%20Orientierungspraktikum.pdf?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Fachmittelschule"
+  },
+  {
+    "name": "220.40 Reglement über die Facharbeit.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/3._Fachmittelschule/220.40%20Reglement%20%C3%BCber%20die%20Facharbeit.pdf?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Fachmittelschule"
+  },
+  {
+    "name": "220.45 Reglement über die Fachmaturaarbeit.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/3._Fachmittelschule/220.45%20Reglement%20%C3%BCber%20die%20Fachmaturaarbeit.pdf?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Fachmittelschule"
+  },
+  {
+    "name": "220.60 Weisungen über den Instrumentalunterricht an der FMS.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/2._Bildung/3._Fachmittelschule/220.60%20Weisungen%20%C3%BCber%20den%20Instrumentalunterricht%20an%20der%20FMS.pdf?forcedownload=1",
+    "category": "Bildung",
+    "subCategory": "Fachmittelschule"
+  },
+  {
+    "name": "300.30 Weisungen über das Arbeits- und Sozialverhalten.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/3._Noten_und_Leistungen/1._Allgemein/300.30%20Weisungen%20%C3%BCber%20das%20Arbeits-%20und%20Sozialverhalten.pdf?forcedownload=1",
+    "category": "Noten und Leistungen",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "300.50 Kantonales Merkblatt über den Nachteilsausgleich.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/3._Noten_und_Leistungen/1._Allgemein/300.50%20Kantonales%20Merkblatt%20%C3%BCber%20den%20Nachteilsausgleich.pdf?forcedownload=1",
+    "category": "Noten und Leistungen",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "300.51 Merkblatt Nachteilsausgleich (NAMN).pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/3._Noten_und_Leistungen/1._Allgemein/300.51%20Merkblatt%20Nachteilsausgleich%20%28NAMN%29.pdf?forcedownload=1",
+    "category": "Noten und Leistungen",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "300.60 Leitfaden_Plagiate_KI.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/3._Noten_und_Leistungen/1._Allgemein/300.60%20Leitfaden_Plagiate_KI.pdf?forcedownload=1",
+    "category": "Noten und Leistungen",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "310.10 Reglement über die Notengebung am Gymnasium.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/3._Noten_und_Leistungen/2._Gymnasium/310.10%20Reglement%20%C3%BCber%20die%20Notengebung%20am%20Gymnasium.pdf?forcedownload=1",
+    "category": "Noten und Leistungen",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "310.11 Berechnung der Maturanoten.xlsx",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/3._Noten_und_Leistungen/2._Gymnasium/310.11%20Berechnung%20der%20Maturanoten.xlsx?forcedownload=1",
+    "category": "Noten und Leistungen",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "310.11 Berechnung der Maturitätsnoten.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/3._Noten_und_Leistungen/2._Gymnasium/310.11%20Berechnung%20der%20Maturit%C3%A4tsnoten.pdf?forcedownload=1",
+    "category": "Noten und Leistungen",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "310.12 Erhebung der Semesternote im Instrumentalunterricht.docx",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/3._Noten_und_Leistungen/2._Gymnasium/310.12%20Erhebung%20der%20Semesternote%20im%20Instrumentalunterricht.docx?forcedownload=1",
+    "category": "Noten und Leistungen",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "310.12 Erhebung der Semesternote im Instrumentalunterricht.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/3._Noten_und_Leistungen/2._Gymnasium/310.12%20Erhebung%20der%20Semesternote%20im%20Instrumentalunterricht.pdf?forcedownload=1",
+    "category": "Noten und Leistungen",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "310.20 Weisungen über die mündlichen Examen am Ende des Schuljahres für das Gymnasium.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/3._Noten_und_Leistungen/2._Gymnasium/310.20%20Weisungen%20%C3%BCber%20die%20m%C3%BCndlichen%20Examen%20am%20Ende%20des%20Schuljahres%20f%C3%BCr%20das%20Gymnasium.pdf?forcedownload=1",
+    "category": "Noten und Leistungen",
+    "subCategory": "Gymnasium"
+  },
+  {
+    "name": "320.10 Reglement über die Notengebung an der Fachmittelschule.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/3._Noten_und_Leistungen/3._Fachmittelschule/320.10%20Reglement%20%C3%BCber%20die%20Notengebung%20an%20der%20Fachmittelschule.pdf?forcedownload=1",
+    "category": "Noten und Leistungen",
+    "subCategory": "Fachmittelschule"
+  },
+  {
+    "name": "320.11 Berechnung der Abschlussnoten für den Fachmittelschulausweis.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/3._Noten_und_Leistungen/3._Fachmittelschule/320.11%20Berechnung%20der%20Abschlussnoten%20f%C3%BCr%20den%20Fachmittelschulausweis.pdf?forcedownload=1",
+    "category": "Noten und Leistungen",
+    "subCategory": "Fachmittelschule"
+  },
+  {
+    "name": "320.11a Excel-Formular - Berechnung der FMS-Abschlussnoten.xlsx",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/3._Noten_und_Leistungen/3._Fachmittelschule/320.11a%20Excel-Formular%20-%20Berechnung%20der%20FMS-Abschlussnoten.xlsx?forcedownload=1",
+    "category": "Noten und Leistungen",
+    "subCategory": "Fachmittelschule"
+  },
+  {
+    "name": "320.12 Berechnung der Fachmaturitätsnoten.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/3._Noten_und_Leistungen/3._Fachmittelschule/320.12%20Berechnung%20der%20Fachmaturit%C3%A4tsnoten.pdf?forcedownload=1",
+    "category": "Noten und Leistungen",
+    "subCategory": "Fachmittelschule"
+  },
+  {
+    "name": "320.20 Weisungen über das Externe Sprachzertifikat an der Fachmittelschule (FMP).pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/3._Noten_und_Leistungen/3._Fachmittelschule/320.20%20Weisungen%20%C3%BCber%20das%20Externe%20Sprachzertifikat%20an%20der%20Fachmittelschule%20%28FMP%29.pdf?forcedownload=1",
+    "category": "Noten und Leistungen",
+    "subCategory": "Fachmittelschule"
+  },
+  {
+    "name": "320.30 Weisungen über die mündlichen Examen an der FMS.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/3._Noten_und_Leistungen/3._Fachmittelschule/320.30%20Weisungen%20%C3%BCber%20die%20m%C3%BCndlichen%20Examen%20an%20der%20FMS.pdf?forcedownload=1",
+    "category": "Noten und Leistungen",
+    "subCategory": "Fachmittelschule"
+  },
+  {
+    "name": "400.10 Reglement über die Absenzen und Dispense.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/4._Absenzen_und_Dispense/400.10%20Reglement%20%C3%BCber%20die%20Absenzen%20und%20Dispense.pdf?forcedownload=1",
+    "category": "Absenzen und Dispense",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "500.10 Weisungen über die Informationspflicht an die Schülerschaft.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/5._Information_Kommunikation_und_Konferenzen/500.10%20Weisungen%20%C3%BCber%20die%20Informationspflicht%20an%20die%20Sch%C3%BClerschaft.pdf?forcedownload=1",
+    "category": "Information Kommunikation und Konferenzen",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "500.15 Weisungen über die Maturazeitung.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/5._Information_Kommunikation_und_Konferenzen/500.15%20Weisungen%20%C3%BCber%20die%20Maturazeitung.pdf?forcedownload=1",
+    "category": "Information Kommunikation und Konferenzen",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "500.20 Weisungen über die Aufgabe und Verantwortlichkeit des Chefs.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/5._Information_Kommunikation_und_Konferenzen/500.20%20Weisungen%20%C3%BCber%20die%20Aufgabe%20und%20Verantwortlichkeit%20des%20Chefs.pdf?forcedownload=1",
+    "category": "Information Kommunikation und Konferenzen",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "500.30 Reglement über die Schulkonferenz.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/5._Information_Kommunikation_und_Konferenzen/500.30%20Reglement%20%C3%BCber%20die%20Schulkonferenz.pdf?forcedownload=1",
+    "category": "Information Kommunikation und Konferenzen",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "500.50 Weisungen über die Kommunikation.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/5._Information_Kommunikation_und_Konferenzen/500.50%20Weisungen%20%C3%BCber%20die%20Kommunikation.pdf?forcedownload=1",
+    "category": "Information Kommunikation und Konferenzen",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "600.10 Weisungen über die IT-Sicherheit an der KSA.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/6._Informatik/600.10%20Weisungen%20%C3%BCber%20die%20IT-Sicherheit%20an%20der%20KSA.pdf?forcedownload=1",
+    "category": "Informatik",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "600.20 Weisungen über den Umgang mit Informatikmitteln LP und MA.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/6._Informatik/600.20%20Weisungen%20%C3%BCber%20den%20Umgang%20mit%20Informatikmitteln%20LP%20und%20MA.pdf?forcedownload=1",
+    "category": "Informatik",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "600.30 Weisungen über den Umgang mit Informatikmitteln (Schülerschaft).pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/6._Informatik/600.30%20Weisungen%20%C3%BCber%20den%20Umgang%20mit%20Informatikmitteln%20%28Sch%C3%BClerschaft%29.pdf?forcedownload=1",
+    "category": "Informatik",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "700.10 Weisungen über die Schul- und Hausordnung.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/7._Schul-_und_Hausordnung/700.10%20Weisungen%20%C3%BCber%20die%20Schul-%20und%20Hausordnung.pdf?forcedownload=1",
+    "category": "Schul- und Hausordnung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "700.15 Weisungen über die Verabschiedung der Abschlussklassen.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/7._Schul-_und_Hausordnung/700.15%20Weisungen%20%C3%BCber%20die%20Verabschiedung%20der%20Abschlussklassen.pdf?forcedownload=1",
+    "category": "Schul- und Hausordnung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "700.30 Weisungen über die Raucherzonen der KSA.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/7._Schul-_und_Hausordnung/700.30%20Weisungen%20%C3%BCber%20die%20Raucherzonen%20der%20KSA.pdf?forcedownload=1",
+    "category": "Schul- und Hausordnung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "700.50 Weisungen über die Benutzung der Sportanlagen der KSA in Pfäffikon.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/7._Schul-_und_Hausordnung/700.50%20Weisungen%20%C3%BCber%20die%20Benutzung%20der%20Sportanlagen%20der%20KSA%20in%20Pf%C3%A4ffikon.pdf?forcedownload=1",
+    "category": "Schul- und Hausordnung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "700.51 Weisungen über die Benutzung der Sportanlagen der KSA in Nuolen.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/7._Schul-_und_Hausordnung/700.51%20Weisungen%20%C3%BCber%20die%20Benutzung%20der%20Sportanlagen%20der%20KSA%20in%20Nuolen.pdf?forcedownload=1",
+    "category": "Schul- und Hausordnung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "700.60 Weisungen über die Benutzung der Räume der KSA.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/7._Schul-_und_Hausordnung/700.60%20Weisungen%20%C3%BCber%20die%20Benutzung%20der%20R%C3%A4ume%20der%20KSA.pdf?forcedownload=1",
+    "category": "Schul- und Hausordnung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "700.70 Weisungen über die Nutzung der Räumlichkeiten - Ergänzende Regelungen.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/7._Schul-_und_Hausordnung/700.70%20Weisungen%20%C3%BCber%20die%20Nutzung%20der%20R%C3%A4umlichkeiten%20-%20Erg%C3%A4nzende%20Regelungen.pdf?forcedownload=1",
+    "category": "Schul- und Hausordnung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.10 Reglement über die Aufgabe und Verantwortlichkeit der Fachlehrperson.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.10%20Reglement%20%C3%BCber%20die%20Aufgabe%20und%20Verantwortlichkeit%20der%20Fachlehrperson.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.20 Reglement über die Aufgabe der Klassenlehrperson.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.20%20Reglement%20%C3%BCber%20die%20Aufgabe%20der%20Klassenlehrperson.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.30 Weisungen über die Aufgabe und Verantwortlichkeit des Fachvorstands.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.30%20Weisungen%20%C3%BCber%20die%20Aufgabe%20und%20Verantwortlichkeit%20des%20Fachvorstands.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.31 Weisungen über den ICT-Fachvorstand.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.31%20Weisungen%20%C3%BCber%20den%20ICT-Fachvorstand.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.32 Weisungen über den BiM-Fachvorstand.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.32%20Weisungen%20%C3%BCber%20den%20BiM-Fachvorstand.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.33 Weisungen über die Aufgabe und Verantwortlichkeit des FMS-Fachvorstands.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.33%20Weisungen%20%C3%BCber%20die%20Aufgabe%20und%20Verantwortlichkeit%20des%20FMS-Fachvorstands.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.34 Weisungen über die Aufgabe und Verantwortlichkeit des Talentbetreuenden.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.34%20Weisungen%20%C3%BCber%20die%20Aufgabe%20und%20Verantwortlichkeit%20des%20Talentbetreuenden.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.35 Reglement über die Aufgabe und Verantwortlichkeit der Qualitätsgruppe Q2E.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.35%20Reglement%20%C3%BCber%20die%20Aufgabe%20und%20Verantwortlichkeit%20der%20Qualit%C3%A4tsgruppe%20Q2E.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.40 Weisungen über das Mentorat.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.40%20Weisungen%20%C3%BCber%20das%20Mentorat.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.50 Pflichtenheft des Rektors.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.50%20Pflichtenheft%20des%20Rektors.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.51 Pflichtenheft des Prorektors I.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.51%20Pflichtenheft%20des%20Prorektors%20I.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.52 Pflichtenheft Prorektorat II.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.52%20Pflichtenheft%20Prorektorat%20II.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.53 Pflichtenheft des Prorektors III.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.53%20Pflichtenheft%20des%20Prorektors%20III.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.54 Pflichtenheft des Verwalters.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.54%20Pflichtenheft%20des%20Verwalters.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.55 Weisung über die Jahresarbeitszeit.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.55%20Weisung%20%C3%BCber%20die%20Jahresarbeitszeit.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.60 Weisungen über die individuelle Weiterbildung der Lehrpersonen.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.60%20Weisungen%20%C3%BCber%20die%20individuelle%20Weiterbildung%20der%20Lehrpersonen.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.61 Weisungen über die individuelle Weiterbildung der Mitarbeitenden.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.61%20Weisungen%20%C3%BCber%20die%20individuelle%20Weiterbildung%20der%20Mitarbeitenden.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "800.70 Weisungen über die Durchführung von Praktika.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/8._Lehrpersonen_und_Schulleitung/800.70%20Weisungen%20%C3%BCber%20die%20Durchf%C3%BChrung%20von%20Praktika.pdf?forcedownload=1",
+    "category": "Lehrpersonen und Schulleitung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "900.20 Weisungen über die Gebühren.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/9._Sekretariat_und_Verwaltung/900.20%20Weisungen%20%C3%BCber%20die%20Geb%C3%BChren.pdf?forcedownload=1",
+    "category": "Sekretariat und Verwaltung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "900.30 Weisungen über die Spesenentschädigung für Lehrpersonen und Mitarbeitende.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/9._Sekretariat_und_Verwaltung/900.30%20Weisungen%20%C3%BCber%20die%20Spesenentsch%C3%A4digung%20f%C3%BCr%20Lehrpersonen%20und%20Mitarbeitende.pdf?forcedownload=1",
+    "category": "Sekretariat und Verwaltung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "900.40 Weisungen über die Vergünstigungen.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/9._Sekretariat_und_Verwaltung/900.40%20Weisungen%20%C3%BCber%20die%20Verg%C3%BCnstigungen.pdf?forcedownload=1",
+    "category": "Sekretariat und Verwaltung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "900.501 Stellenbeschreibung Rektoratssekretärin.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/9._Sekretariat_und_Verwaltung/900.501%20Stellenbeschreibung%20Rektoratssekret%C3%A4rin.pdf?forcedownload=1",
+    "category": "Sekretariat und Verwaltung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "900.502 Stellenbeschreibung Sekretärin.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/9._Sekretariat_und_Verwaltung/900.502%20Stellenbeschreibung%20Sekret%C3%A4rin.pdf?forcedownload=1",
+    "category": "Sekretariat und Verwaltung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "900.503 Stellenbeschreibung Verwaltungsassistentin.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/9._Sekretariat_und_Verwaltung/900.503%20Stellenbeschreibung%20Verwaltungsassistentin.pdf?forcedownload=1",
+    "category": "Sekretariat und Verwaltung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "900.504 Stellenbeschreibung Bibliothekarin.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/9._Sekretariat_und_Verwaltung/900.504%20Stellenbeschreibung%20Bibliothekarin.pdf?forcedownload=1",
+    "category": "Sekretariat und Verwaltung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "900.505 Stellenbeschreibung Hauswart Pfäffikon.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/9._Sekretariat_und_Verwaltung/900.505%20Stellenbeschreibung%20Hauswart%20Pf%C3%A4ffikon.pdf?forcedownload=1",
+    "category": "Sekretariat und Verwaltung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "900.506 Stellenbeschreibung Hauswart Nuolen.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/9._Sekretariat_und_Verwaltung/900.506%20Stellenbeschreibung%20Hauswart%20Nuolen.pdf?forcedownload=1",
+    "category": "Sekretariat und Verwaltung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "900.507 Stellenbeschreibung Turnhallenwart.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/9._Sekretariat_und_Verwaltung/900.507%20Stellenbeschreibung%20Turnhallenwart.pdf?forcedownload=1",
+    "category": "Sekretariat und Verwaltung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "900.508 Stellenbeschreibung Naturwissenschaftlicher Assistent.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/9._Sekretariat_und_Verwaltung/900.508%20Stellenbeschreibung%20Naturwissenschaftlicher%20Assistent.pdf?forcedownload=1",
+    "category": "Sekretariat und Verwaltung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "900.509 Stellenbeschreibung Naturwissenschaftlicher Assistent.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/9._Sekretariat_und_Verwaltung/900.509%20Stellenbeschreibung%20Naturwissenschaftlicher%20Assistent.pdf?forcedownload=1",
+    "category": "Sekretariat und Verwaltung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "900.510 Stellenbeschreibung Naturwissenschaftliche Assistentin.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/9._Sekretariat_und_Verwaltung/900.510%20Stellenbeschreibung%20Naturwissenschaftliche%20Assistentin.pdf?forcedownload=1",
+    "category": "Sekretariat und Verwaltung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "900.511 Stellenbeschreibung Techn-Naturwissenschaftl. Assistent Nuolen.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/9._Sekretariat_und_Verwaltung/900.511%20Stellenbeschreibung%20Techn-Naturwissenschaftl.%20%20Assistent%20Nuolen.pdf?forcedownload=1",
+    "category": "Sekretariat und Verwaltung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "900.512 Stellenbeschreibung Technischer Assistent SIBE.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/9._Sekretariat_und_Verwaltung/900.512%20Stellenbeschreibung%20Technischer%20Assistent%20SIBE.pdf?forcedownload=1",
+    "category": "Sekretariat und Verwaltung",
+    "subCategory": "Allgemein"
+  },
+  {
+    "name": "Übersicht zur Systematischen Rechtssammlung der KSA.pdf",
+    "url": "https://moodle.ksasz.ch/pluginfile.php/857/mod_folder/content/0/%C3%9Cbersicht%20zur%20Systematischen%20Rechtssammlung%20der%20KSA.pdf?forcedownload=1",
+    "category": "Übersicht",
+    "subCategory": "Allgemein"
+  }
+]
