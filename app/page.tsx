@@ -1,12 +1,12 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import documents from "./reglements.json";
 
 type Doc = (typeof documents)[number];
 
 const synonymGroups = [
-  ["absenz", "abwesen", "fehlen", "fehlzeit", "krank", "krankheit", "arzt", "dispens", "urlaub", "freistell", "beurlaub"],
+  ["absenz", "abwesen", "fehlen", "fehlzeit", "krank", "krankheit", "arzt", "dispens", "urlaub", "freistell", "beurlaub", "ferien", "ferienverlängerung", "ferienverlaengerung", "weihnachtsferien", "familienurlaub", "schulfrei"],
   ["note", "noten", "bewertung", "leistung", "zeugnis", "promotion", "durchschnitt", "prüfung", "examen", "matura", "abschluss"],
   ["übertritt", "eintritt", "aufnahme", "wechsel", "austritt", "wiedereintritt", "schulwechsel"],
   ["ausland", "auslandsjahr", "sprachaufenthalt", "fremdsprache", "austausch"],
@@ -32,9 +32,14 @@ function normalize(text: string) {
 function termsFor(question: string) {
   const normalized = normalize(question);
   const base = normalized.split(/\s+/).filter((w) => w.length > 1 && !stopWords.has(w));
+  const tokens = new Set(normalized.split(/\s+/));
   const expanded = new Set(base);
   synonymGroups.forEach((group) => {
-    if (group.some((word) => normalized.includes(normalize(word)))) group.forEach((word) => expanded.add(normalize(word)));
+    const matches = group.some((word) => {
+      const candidate = normalize(word);
+      return candidate.length <= 3 ? tokens.has(candidate) : normalized.includes(candidate);
+    });
+    if (matches) group.forEach((word) => expanded.add(normalize(word)));
   });
   return [...expanded];
 }
@@ -76,12 +81,13 @@ export default function Home() {
   const [question, setQuestion] = useState("");
   const [submitted, setSubmitted] = useState("");
   const [activeCategory, setActiveCategory] = useState("Alle");
+  const resultsRef = useRef<HTMLElement>(null);
 
   const categories = useMemo(() => ["Alle", ...Array.from(new Set(documents.map((d) => d.category)))], []);
   const hits = useMemo(() => {
     if (!submitted) return [];
     const terms = termsFor(submitted);
-    return documents.map((doc) => ({ ...doc, score: scoreDoc(doc, terms) })).filter((d) => d.score > 0).sort((a, b) => b.score - a.score || a.name.localeCompare(b.name)).slice(0, 8);
+    return documents.map((doc) => ({ ...doc, score: scoreDoc(doc, terms) })).filter((d) => d.score >= 3).sort((a, b) => b.score - a.score || a.name.localeCompare(b.name)).slice(0, 8);
   }, [submitted]);
   const catalog = activeCategory === "Alle" ? documents : documents.filter((d) => d.category === activeCategory);
 
@@ -90,6 +96,10 @@ export default function Home() {
     setQuestion(value);
     setSubmitted(value.trim());
   }
+
+  useEffect(() => {
+    if (submitted) requestAnimationFrame(() => resultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }));
+  }, [submitted]);
 
   return (
     <main>
@@ -104,13 +114,13 @@ export default function Home() {
         <p className="intro">Schildern Sie Ihre Situation in eigenen Worten. Das Infotool erkennt verwandte Begriffe, findet die einschlägigen Reglemente und zeigt die Originalquellen.</p>
         <form className="askBox" onSubmit={(e) => { e.preventDefault(); ask(); }}>
           <label htmlFor="question">Ihre Frage</label>
-          <textarea id="question" value={question} onChange={(e) => setQuestion(e.target.value)} placeholder="z. B. Ich war drei Tage krank – wie muss ich die Absenz entschuldigen?" />
+          <textarea id="question" value={question} onChange={(e) => setQuestion(e.target.value)} onKeyDown={(e) => { if ((e.metaKey || e.ctrlKey) && e.key === "Enter") { e.preventDefault(); ask(); } }} placeholder="z. B. Ich war drei Tage krank – wie muss ich die Absenz entschuldigen?" />
           <div className="askActions"><span><kbd>⌘</kbd> + <kbd>Enter</kbd> zum Suchen</span><button type="submit">Reglemente prüfen <span>→</span></button></div>
         </form>
         <div className="examples"><span>Beispiele</span>{["Darf ich das Schwerpunktfach wechseln?", "Wie werden Maturanoten berechnet?", "Welche Regeln gelten für KI bei Arbeiten?"].map((x) => <button key={x} onClick={() => ask(x)}>{x}</button>)}</div>
       </section>
 
-      {submitted && <section className="results" aria-live="polite">
+      {submitted && <section className="results" ref={resultsRef} aria-live="polite">
         <div className="resultHeading"><span>Auswertung</span><strong>{hits.length} relevante Hinweise</strong></div>
         <article className="answerCard">
           <div className="answerIcon">✓</div><div><div className="answerLabel">Antwort auf Basis der Rechtssammlung</div><p>{buildAnswer(submitted, hits)}</p></div>
