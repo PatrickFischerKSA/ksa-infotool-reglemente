@@ -1,0 +1,2 @@
+:HL["/ksa-infotool-reglemente/_next/static/css/d149aec8f552c30f.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"T8EMs02Je29D8NbQ3uIH5"}
