@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://patrickfischerksa.github.io/ksa-infotool-reglemente/"),
   title: "KSA Infotool · Reglemente",
   description: "Fragen zu den Reglementen der Kantonsschule Ausserschwyz verständlich klären.",
   icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
